@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "750226947597",
+    "firebase_url": "https://smart-lamp-danial-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smart-lamp-danial",
+    "storage_bucket": "smart-lamp-danial.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750226947597:android:c38f1e16c3ffae9293df44",
+        "android_client_info": {
+          "package_name": "com.example.jm26_4a"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6O2zw7q21y8Wj0p041BId3qo9zTNaplM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

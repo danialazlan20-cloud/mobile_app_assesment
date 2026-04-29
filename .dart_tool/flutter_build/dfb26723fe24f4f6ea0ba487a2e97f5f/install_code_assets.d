@@ -1,0 +1,1 @@
+ C:\\Users\\dania\\StudioProjects\\jm26_4a\\.dart_tool\\flutter_build\\dfb26723fe24f4f6ea0ba487a2e97f5f\\native_assets.json: 
